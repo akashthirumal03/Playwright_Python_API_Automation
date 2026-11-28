@@ -1,4 +1,6 @@
 __pycache__/
 .pytest_cache/
 report.html
+allure-results/
+allure-report/
 venv/
